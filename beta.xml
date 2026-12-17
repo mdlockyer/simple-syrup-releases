@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent releases of Simple Syrup for macOS.</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.0-beta.7</title>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>1.0.0-beta.7</sparkle:shortVersionString>
+      <title>Version 1.0.0-beta.8</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 17 Dec 2026 02:51:29 GMT</pubDate>
-      <sparkle:fullReleaseNotesLink>https://github.com/mdlockyer/simple-syrup-releases/releases/tag/v1.0.0-beta.7</sparkle:fullReleaseNotesLink>
-      <enclosure url="https://github.com/mdlockyer/simple-syrup-releases/releases/download/v1.0.0-beta.7/SimpleSyrup_1.0.0-beta.7_universal.zip" length="69817693" type="application/octet-stream" sparkle:edSignature="eEwK/KUfQH+159FI1YbzMHudMJTAT0sbsbIR+vH5EIRmKoxeyhB00BlcCq7gACNyf/JQQI/dpUJj2SWl+qj/Dw=="></enclosure>
+      <pubDate>Thu, 17 Dec 2026 05:09:41 GMT</pubDate>
+      <sparkle:fullReleaseNotesLink>https://github.com/mdlockyer/simple-syrup-releases/releases/tag/v1.0.0-beta.8</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/mdlockyer/simple-syrup-releases/releases/download/v1.0.0-beta.8/SimpleSyrup_1.0.0-beta.8_universal.zip" length="69881106" type="application/octet-stream" sparkle:edSignature="ZT7b3i4ujCh6AQTVNd8xcSu3HXx9PeMsbWLoExt+acsRC4zP3PntlDoXPDtCS2AoPQ+ODuuD9B8FHeicHmzcCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FHl8PoERq3kErfW8MNXEHMqUN3edHb9BL+NtR6+8L8c8nb7+pPMdExMEHP4JRVsiG4WAjPCffxuHoALfE5MgAg==
+edSignature: Oql6SBIefbLF2HBt+i8Oa/BRYKZohpTd+aGNmVZlQe/+ceJlrx31rsxYtf47mwl0z5iIz4TbnJispsxmkErYAg==
 length: 1437
 -->
